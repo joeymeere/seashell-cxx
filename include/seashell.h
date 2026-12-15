@@ -19,7 +19,7 @@
 
 #define SEASHELL_CXX_VERSION "0.1.0"
 /* built from this commit since we don't have releases damn you frank */
-#define SEASHELL_UPSTREAM_REV "e36678069bfc0a89850ff7c7f686bbf430d97b92"
+#define SEASHELL_UPSTREAM_REV "1da14e52ef5e0f52e8cfa70cfe00136bbe574f99"
 
 #ifdef __cplusplus
 extern "C" {
