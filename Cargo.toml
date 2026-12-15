@@ -12,7 +12,7 @@ crate-type = ["staticlib", "cdylib"]
 
 [dependencies]
 bincode = "1.3.3"
-seashell-core = { package = "seashell", git = "https://github.com/soundsonacid/seashell", rev = "e36678069bfc0a89850ff7c7f686bbf430d97b92" }
+seashell-core = { package = "seashell", git = "https://github.com/soundsonacid/seashell", rev = "1da14e52ef5e0f52e8cfa70cfe00136bbe574f99" }
 openssl = { version = "0.10.81", features = ["vendored"] }
 serde = "1"
 solana-account = "4.3.1"
